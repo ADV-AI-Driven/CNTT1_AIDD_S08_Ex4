@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Duyệt giao diện màn hình đăng nhập",
+    "assignee_id": 3,
+    "due_date": "2026-12-08",
+    "done": true
+  },
+  {
+    "id": 2,
+    "title": "Chuẩn bị dữ liệu demo",
+    "assignee_id": 2,
+    "due_date": "2026-12-10",
+    "done": false
+  },
+  {
+    "id": 3,
+    "title": "Gửi báo cáo tuần",
+    "assignee_id": 2,
+    "due_date": "2026-12-14",
+    "done": false
+  },
+  {
+    "id": 4,
+    "title": "Đặt phòng họp tầng 3",
+    "assignee_id": 1,
+    "due_date": null,
+    "done": false
+  },
+  {
+    "id": 5,
+    "title": "Sửa lỗi đăng nhập trên Android",
+    "assignee_id": 3,
+    "due_date": "2026-12-13",
+    "done": false
+  },
+  {
+    "id": 6,
+    "title": "Viết hướng dẫn cài đặt",
+    "assignee_id": 4,
+    "due_date": "2026-12-18",
+    "done": false
+  }
+]
