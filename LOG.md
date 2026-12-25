@@ -42,13 +42,13 @@ Phần này Nam đã ghi trong lúc hỏi đáp với agent (bản minh họa do
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: Kết quả: `7/7 mục đạt.` (6 task nhỏ, 19/19 tiêu chí spec có lệnh kiểm)
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Thứ tự phụ thuộc giữa 6 task hợp lý, không có bước commit (đúng `AGENTS.md`), mỗi task đều có `Run:` và `Expected:` cụ thể. Tuy nhiên dòng `Expected:` của Task 6 ghi nhầm `tests 10, pass 10` (5 test cũ + 5 test mới) trong khi repo hiện tại có 6 test cũ (`Test: 6/6 qua.`). Đã tự sửa lại thành `tests 11, pass 11, fail 0` (6 test cũ + 5 test mới) và chạy lại `node ../check.mjs plan docs/plans/task-search-filter.md docs/specs/task-search-filter.md` đạt `7/7 mục đạt.`.
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 7 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 1 | 0 | Không |
